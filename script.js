@@ -1,63 +1,63 @@
 const projects = [
   {
-    name: "Open AI Datasets",
-    language: "Machine Learning",
-    year: "Ongoing",
+    name: "Agentic AI",
+    language: "AI Systems",
+    year: "Exploration",
     description:
-      "Open-source datasets and practical AI work that make experimentation, testing, and continuous improvement accessible in public.",
+      "Learning how AI agents can plan, use tools, and work through useful tasks, with an emphasis on careful experimentation and clear explanations.",
     link: "https://github.com/Naksh7Gupta",
-    focus: "Open-source work",
-    stars: 1,
+    focus: "Applied learning",
+    stars: "Learning in public",
   },
   {
-    name: "Computer Vision",
-    language: "Vision Systems",
-    year: "Ongoing",
-    description:
-      "Exploring perception-focused systems and visual intelligence as foundations for reliable real-world AI applications.",
-    link: "https://github.com/Naksh7Gupta",
-    focus: "Applied research",
-    stars: 1,
-  },
-  {
-    name: "Generative AI",
+    name: "Generative AI & Deep Learning",
     language: "Deep Learning",
     year: "Ongoing",
     description:
-      "Technical experiments in generative models, with an emphasis on implementation, testing, and understanding system behavior.",
+      "Exploring generative models and advanced deep learning through hands-on experiments that make the concepts easier to understand.",
     link: "https://github.com/Naksh7Gupta",
-    focus: "AI experimentation",
-    stars: 1,
+    focus: "AI exploration",
+    stars: "Open experiments",
   },
   {
-    name: "Autonomous AI Drone",
-    language: "Robotics",
-    year: "In development",
+    name: "AI for Medical Learning",
+    language: "Learning Tools",
+    year: "Exploration",
     description:
-      "Ongoing research toward an AI drone capable of perception, navigation, and responsible real-world mission execution.",
+      "Developing ideas for an AI workspace that could help medical students organize learning and work with complex study material.",
     link: "https://github.com/Naksh7Gupta",
-    focus: "Robotics research",
-    stars: 1,
+    focus: "Human-centered AI",
+    stars: "Early-stage ideas",
   },
   {
-    name: "Practical AI Systems",
+    name: "AI + Space",
+    language: "Frontier exploration",
+    year: "Ongoing",
+    description:
+      "Following how artificial intelligence could support discovery, exploration, and new ways of understanding space.",
+    link: "https://github.com/Naksh7Gupta",
+    focus: "Cross-disciplinary",
+    stars: "Research interest",
+  },
+  {
+    name: "Open AI Experiments",
     language: "AI Engineering",
     year: "Ongoing",
     description:
-      "Building and evaluating useful AI systems with a focus on real-world constraints, reliable behavior, and steady iteration.",
+      "Building and sharing practical experiments, documenting what works, what fails, and what can be improved next.",
     link: "https://github.com/Naksh7Gupta",
-    focus: "Systems engineering",
-    stars: 1,
+    focus: "Open work",
+    stars: "Build and share",
   },
   {
     name: "ThinkNet",
-    language: "Open AI",
-    year: "Ongoing",
+    language: "AI Learning Community",
+    year: "Growing",
     description:
-      "Open projects, datasets, and technical work created around a long-term goal of contributing useful AI technologies.",
+      "A long-term effort to make AI accessible through a YouTube-led learning community that can grow into an open-source organization creating useful, ambitious projects.",
     link: "https://github.com/Naksh7Gupta",
-    focus: "Long-term vision",
-    stars: 1,
+    focus: "Community mission",
+    stars: "Learn together",
   },
 ];
 
@@ -77,7 +77,7 @@ projectGrid.innerHTML = projects
         </div>
         <div class="project-meta">
           <span>${project.year}</span>
-          <span>${project.stars} star</span>
+          <span>${project.stars}</span>
         </div>
         <a class="project-link" href="${project.link}" target="_blank" rel="noreferrer">
           View ${project.name === "ThinkNet" ? "work" : "focus"}
